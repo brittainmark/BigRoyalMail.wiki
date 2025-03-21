@@ -8,7 +8,7 @@ If you have found this useful and would like to reward the maintainer you can ma
 
 ### Choose your current version
 
-- [3.8 any](#From Version 3.7 to 3.8 any)
+- [3.8 any](#From-Version-3.7-to-3.8-any)
 - [3.7 any](#From Version 3.7 to 3.8 any)
 - [3.6 any](#3.5.0)
 - [3.5 any](#3.5.0)
