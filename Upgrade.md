@@ -38,7 +38,7 @@ If you have found this useful and would like to reward the maintainer you can ma
 ## From Version 3.7 to 3.8 any
 
 1. If you are using zen cart 1.5.7 or below BigRoyalMail may still work if you do not remove the current language files.
-2. If you are using zen cart 1.5.8 or above and have not deleted the old language files see [From Version 3.5.0 to 3.6 any](#3.5.0) below.- Copy the files from BigRoyalMail\_V3.9.0/includes/\- and
+2. If you are using zen cart 1.5.8 or above and have not deleted the old language files see [From Version 3.5.0 to 3.6 any](#from-version-350-to-36-any) below.- Copy the files from BigRoyalMail\_V3.9.0/includes/\- and
      BigRoyalMail\_V3.9.0/images/\- onto your server into:
      YOUR\_SHOPPING\_CART\_DIRECTORY/includes/
 
