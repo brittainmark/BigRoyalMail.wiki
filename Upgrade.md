@@ -31,7 +31,7 @@ If you have found this useful and would like to reward the maintainer you can ma
 - [3.1 any](#from-version-31)
 - [3.0.1](#from-version-301)
 - [3.0.0 or 3.0.0a](#from-version-300-or-300a)
-- [2. any](#from-version-20)
+- [2. any](#from-version-2)
 
 **NB.** If you are using Zen Cart Version 1.3.8 and you are required to run Install3.2.sql, you will need to use the script in 1.3.8_scripts and not the one in the top level.
 
