@@ -4,7 +4,7 @@
 Welcome to the Big Royal Mail Wiki! This project provides comprehensive shipping options for Zen Cart using the Royal Mail service.
 
 ### Table of Contents
-- [Credits](#credits)
+- [Credits](https://github.com/brittainmark/BigRoyalMail/wiki/Credits)
 - [How to Use Attribute Pricing](#how-to-use-attribute-pricing)
 - [Readme](#readme)
 - [Upgrades](#upgrades)
