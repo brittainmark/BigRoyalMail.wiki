@@ -5,7 +5,7 @@ Welcome to the Big Royal Mail Wiki! This project provides comprehensive shipping
 
 ### Table of Contents
 - [Credits](https://github.com/brittainmark/BigRoyalMail/wiki/Credits)
-- [How to Use Attribute Pricing](#how-to-use-attribute-pricing)
+- [How to Use Attribute Pricing](https://github.com/brittainmark/BigRoyalMail/wiki/AttributePricing)
 - [Readme](#readme)
 - [Upgrades](#upgrades)
 - [Exception Image](#exception-image)
