@@ -10,9 +10,6 @@ Welcome to the Big Royal Mail Wiki! This project provides comprehensive shipping
 - [Upgrades](#upgrades)
 - [Exception Image](#exception-image)
 
-### Credits
-Find the credits for the project [here](https://github.com/brittainmark/BigRoyalMail/blob/main/docs/CREDITS.htm).
-
 ### How to Use Attribute Pricing
 Detailed instructions on using attribute pricing can be found [here](https://github.com/brittainmark/BigRoyalMail/blob/main/docs/HowToUseAttributePricing.htm).
 
