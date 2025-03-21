@@ -27,7 +27,7 @@ If you have found this useful and would like to reward the maintainer you can ma
 - [3.2.3](#from-version-321-to-34-any)
 - [3.2.2](#from-version-321-to-34-any)
 - [3.2.1](#from-version-321-to-34-any)
-- [3.2.0](#from-version-32)
+- [3.2.0](#from-version-320)
 - [3.1 any](#from-version-31-1)
 - [3.0.1](#from-version-301)
 - [3.0.0 or 3.0.0a](#from-version-3-0-0-or-3-0-0a)
