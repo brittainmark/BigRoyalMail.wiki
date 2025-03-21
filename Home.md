@@ -4,17 +4,14 @@
 Welcome to the Big Royal Mail Wiki! This project provides comprehensive shipping options for Zen Cart using the Royal Mail service.
 
 ### Table of Contents
-- [Credits](https://github.com/brittainmark/BigRoyalMail/wiki/Credits)
-- [How to Use Attribute Pricing](https://github.com/brittainmark/BigRoyalMail/wiki/AttributePricing)
-- [Readme](#readme)
-- [Upgrades](#upgrades)
+- [How to Install Big Royal Mail] (Installation)
+- [How to Upgrade](#Upgrade)
+- [How to Use Attribute Pricing](AttributePricing)
 - [Exception Image](#exception-image)
+- [Credits](Credits)
 
 ### How to Use Attribute Pricing
 Detailed instructions on using attribute pricing can be found [here](https://github.com/brittainmark/BigRoyalMail/blob/main/docs/HowToUseAttributePricing.htm).
-
-### Readme
-The readme file, which includes an overview of the project, is available [here](https://github.com/brittainmark/BigRoyalMail/blob/main/docs/README.htm).
 
 ### Upgrades
 Information on how to upgrade the project can be found [here](https://github.com/brittainmark/BigRoyalMail/blob/main/docs/UPGRADES.htm).
