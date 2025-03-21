@@ -6,7 +6,7 @@ If you have found this useful and would like to reward the maintainer you can ma
 
 **IMPORTANT:** Version 3.7.0 onwards has been designed to work with Zen Cart V1.5.8 upwards. If you are using a version of Zen Cart before this, it will not function correctly. However, you can still use the mmmYYYYUpdate.sql files to update your rates.
 
-### Choose your current version
+## Choose your current version
 
 - [3.8 any](#from-version-37-to-38-any)
 - [3.7 any](#from-version-37-to-38-any)
@@ -30,8 +30,8 @@ If you have found this useful and would like to reward the maintainer you can ma
 - [3.2.0](#from-version-32)
 - [3.1 any](#from-version-31-1)
 - [3.0.1](#from-version-301)
-- [3.0.0 or 3.0.0a](#3.0)
-- [2. any](#2.0)
+- [3.0.0 or 3.0.0a](#from-version-3-0-0-or-3-0-0a)
+- [2. any](#from-version-20)
 
 **NB.** If you are using Zen Cart Version 1.3.8 and you are required to run Install3.2.sql, you will need to use the script in 1.3.8_scripts and not the one in the top level.
 
