@@ -37,9 +37,6 @@ If however you want to send items based on their size then you will need to use 
 | rmamlettersf.php          | Y    | N            | N            | N             | N                               |
 | rmamparcel.php            | Y    | Y            | Y            | Y             | N                               |
 | rmamparcelsf.php          | Y    | Y            | Y            | Y             | N                               |
-| rmamteulargeletter.php    | Y    | Y            | N            | N             | N                               |
-| rmamteuletter.php         | Y    | N            | N            | N             | N                               |
-| rmamteuparcel.php         | Y    | Y            | Y            | Y             | N                               |
 | rmamtlargeletter.php      | Y    | Y            | N            | N             | N                               |
 | rmamtletter.php           | Y    | N            | N            | N             | N                               |
 | rmamtparcel.php           | Y    | Y            | Y            | Y             | N                               |
@@ -61,6 +58,18 @@ If however you want to send items based on their size then you will need to use 
 | rmspecialdelivery9am.php  | Y    | Y            | Y            | Y             | Y                               |
 | rmspecialdeliverysat.php  | Y    | Y            | Y            | Y             | Y                               |
 | rmspecialdeliverysat9am.php| Y    | Y            | Y            | Y             | Y                               |
+| rmt24largeletter.php      | Y    | Y            | N            | N             | N                               |
+| rmt24largelettersf.php    | Y    | Y            | N            | N             | N                               |
+| rm24medparcel.php         | Y    | Y            | Y            | Y             | N                               |
+| rm24medparcelsf.php       | Y    | Y            | Y            | Y             | N                               |
+| rm24smlparcel.php         | Y    | Y            | Y            | N             | N                               |
+| rm24smlparcelsf.php       | Y    | Y            | Y            | N             | N                               |
+| rmt48largeletter.php      | Y    | Y            | N            | N             | N                               |
+| rmt48largelettersf.php    | Y    | Y            | N            | N             | N                               |
+| rm48medparcel.php         | Y    | Y            | Y            | Y             | N                               |
+| rm48medparcelsf.php       | Y    | Y            | Y            | Y             | N                               |
+| rm48smlparcel.php         | Y    | Y            | Y            | N             | N                               |
+| rm48smlparcelsf.php       | Y    | Y            | Y            | N             | N                               |
 
 ### Attribute Match Set to True
 | Module                    | None | Large Letter | Small Parcel | Medium Parcel | Special Delivery & Parcel Force |
@@ -87,9 +96,6 @@ If however you want to send items based on their size then you will need to use 
 | rmamlettersf.php          | Y    | N            | N            | N             | N                               |
 | rmamparcel.php            | N    | N            | Y            | Y             | N                               |
 | rmamparcelsf.php          | N    | N            | Y            | Y             | N                               |
-| rmamteulargeletter.php    | N    | Y            | N            | N             | N                               |
-| rmamteuletter.php         | Y    | N            | N            | N             | N                               |
-| rmamteuparcel.php         | N    | N            | Y            | Y             | N                               |
 | rmamtlargeletter.php      | N    | Y            | N            | N             | N                               |
 | rmamtletter.php           | Y    | N            | N            | N             | N                               |
 | rmamtparcel.php           | N    | N            | Y            | Y             | N                               |
@@ -111,6 +117,18 @@ If however you want to send items based on their size then you will need to use 
 | rmspecialdelivery9am.php  | N    | N            | N            | N             | Y                               |
 | rmspecialdeliverysat.php  | N    | N            | N            | N             | Y                               |
 | rmspecialdeliverysat9am.php| N    | N            | N            | N             | Y                               |
+| rmt24largeletter.php      | Y    | Y            | N            | N             | N                               |
+| rmt24largelettersf.php    | Y    | Y            | N            | N             | N                               |
+| rm24medparcel.php         | Y    | N            | N            | Y             | N                               |
+| rm24medparcelsf.php       | Y    | N            | N            | Y             | N                               |
+| rm24smlparcel.php         | Y    | N            | Y            | N             | N                               |
+| rm24smlparcelsf.php       | Y    | N            | Y            | N             | N                               |
+| rmt48largeletter.php      | Y    | Y            | N            | N             | N                               |
+| rmt48largelettersf.php    | Y    | Y            | N            | N             | N                               |
+| rm48medparcel.php         | Y    | N            | N            | Y             | N                               |
+| rm48medparcelsf.php       | Y    | N            | N            | Y             | N                               |
+| rm48smlparcel.php         | Y    | N            | Y            | N             | N                               |
+| rm48smlparcelsf.php       | Y    | N            | Y            | N             | N                               |
 
 ### Set Up the Products
 1. Having installed the modules and set those that you require to "Attribute Exact Match".
