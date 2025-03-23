@@ -36,7 +36,7 @@ If you have found this useful and would like to reward the maintainer you can ma
 
 **NB.** If you are using Zen Cart Version 1.3.8 and you are required to run Install3.2.sql, you will need to use the script in 1.3.8_scripts and not the one in the top level.
 
-## From Version 3.7 to 3.9.1
+## From Version 3.7 to 3.9.0
 
 1. If you are using zen cart 1.5.7 or below BigRoyalMail may still work if you do not remove the current language files.
 2. If you are using zen cart 1.5.8 or above and have not deleted the old language files see [From Version 3.5.0 to 3.6 any](#from-version-350-to-36-any) below.- Copy the files from BigRoyalMail\_V3.9.1/includes/\- and
