@@ -8,9 +8,10 @@ If you have found this useful and would like to reward the maintainer you can ma
 
 ## Choose your current version
 
-- [3.8 any](#from-version-37-to-38-any)
-- [3.7 any](#from-version-37-to-38-any)
-- [3.6 any](#from-version-350-to-36-any)
+- [3.9.1](#from-version-37-to-390)
+- [3.8 any](#from-version-37-to-390)
+- [3.7 any](#from-version-37-to-390)
+- [3.6 any](#from-version-350-to-3-any)
 - [3.5 any](#from-version-350-to-36-any)
 - [3.4.1](#from-version-321-to-34-any)
 - [3.4.0](#from-version-321-to-34-any)
@@ -35,25 +36,25 @@ If you have found this useful and would like to reward the maintainer you can ma
 
 **NB.** If you are using Zen Cart Version 1.3.8 and you are required to run Install3.2.sql, you will need to use the script in 1.3.8_scripts and not the one in the top level.
 
-## From Version 3.7 to 3.8 any
+## From Version 3.7 to 3.9.1
 
 1. If you are using zen cart 1.5.7 or below BigRoyalMail may still work if you do not remove the current language files.
-2. If you are using zen cart 1.5.8 or above and have not deleted the old language files see [From Version 3.5.0 to 3.6 any](#from-version-350-to-36-any) below.- Copy the files from BigRoyalMail\_V3.9.0/includes/\- and
-     BigRoyalMail\_V3.9.0/images/\- onto your server into:
+2. If you are using zen cart 1.5.8 or above and have not deleted the old language files see [From Version 3.5.0 to 3.6 any](#from-version-350-to-36-any) below.- Copy the files from BigRoyalMail\_V3.9.1/includes/\- and
+     BigRoyalMail\_V3.9.1/images/\- onto your server into:
      YOUR\_SHOPPING\_CART\_DIRECTORY/includes/
 
      YOUR\_SHOPPING\_CART\_DIRECTORY/images/
    - To apply the latest rates either
-     1. Run apr2024Update.sql
+     1. Run apr2025Update.sql
         1. **Backup your database before
            running update.**
         2. Login to your zen cart admin
         3. Use Tools > Install SQL Patches
-        4. Copy the contents of apr2024Update.sql and paste
+        4. Copy the contents of apr2025Update.sql and paste
            into the text window
             or
            Use the
-           Browse button to load apr2024Update.sql into zen cart.
+           Browse button to load apr2025Update.sql into zen cart.
         5. Press send button to execute script
      2. OR Uninstall and reinstall all the Royal mail shipping modules
         you are using.
@@ -149,8 +150,8 @@ If you have found this useful and would like to reward the maintainer you can ma
    them to your template these will need changing to 'lang.' files
    and modifying to the zen cart 1.5.8 standard See
    [Zen Cart documentation](https://tutorials.zen-cart.com/user/localization/basic_158_language_customizations/)
-4. Copy the files from BigRoyalMail\_V3.9.0/includes/\- and
-   BigRoyalMail\_V3.9.0/images/\- onto your server into:
+4. Copy the files from BigRoyalMail\_V3.9.1/includes/\- and
+   BigRoyalMail\_V3.9.1/images/\- onto your server into:
    YOUR\_SHOPPING\_CART\_DIRECTORY/includes/
 
    YOUR\_SHOPPING\_CART\_DIRECTORY/images/
@@ -299,8 +300,8 @@ If you have found this useful and would like to reward the maintainer you can ma
          the Browse button to load RemoveAll.sql into zen
          cart.
       5. Press send button to execute script
-6. Copy the files from BigRoyalMail\_V3.9.0/includes/\- and
-   BigRoyalMail\_V3.9.0/images/\- onto your server into:
+6. Copy the files from BigRoyalMail\_V3.9.1/includes/\- and
+   BigRoyalMail\_V3.9.1/images/\- onto your server into:
    YOUR\_SHOPPING\_CART\_DIRECTORY/includes/
 
    YOUR\_SHOPPING\_CART\_DIRECTORY/images/
@@ -430,8 +431,8 @@ If you have found this useful and would like to reward the maintainer you can ma
          the Browse button to load RemoveAll.sql into zen
          cart.
       5. Press send button to execute script
-6. Copy the files from BigRoyalMail\_V3.9.0/includes/\- and
-   BigRoyalMail\_V3.9.0/images/\- onto your server into:
+6. Copy the files from BigRoyalMail\_V3.9.1/includes/\- and
+   BigRoyalMail\_V3.9.1/images/\- onto your server into:
    YOUR\_SHOPPING\_CART\_DIRECTORY/includes/
 
    YOUR\_SHOPPING\_CART\_DIRECTORY/images/
@@ -581,8 +582,8 @@ If you have found this useful and would like to reward the maintainer you can ma
          the Browse button to load RemoveAll.sql into zen
          cart.
       5. Press send button to execute script
-6. Copy the files from BigRoyalMail\_V3.9.0/includes/\- and
-   BigRoyalMail\_V3.9.0/images/\- onto your server into:
+6. Copy the files from BigRoyalMail\_V3.9.1/includes/\- and
+   BigRoyalMail\_V3.9.1/images/\- onto your server into:
    YOUR\_SHOPPING\_CART\_DIRECTORY/includes/
 
    YOUR\_SHOPPING\_CART\_DIRECTORY/images/
@@ -742,8 +743,8 @@ If you have found this useful and would like to reward the maintainer you can ma
          the Browse button to load RemoveAll.sql into zen
          cart.
       5. Press send button to execute script
-6. Copy the files from BigRoyalMail\_V3.9.0/includes/\- and
-   BigRoyalMail\_V3.9.0/images/\- onto your server into:
+6. Copy the files from BigRoyalMail\_V3.9.1/includes/\- and
+   BigRoyalMail\_V3.9.1/images/\- onto your server into:
    YOUR\_SHOPPING\_CART\_DIRECTORY/includes/
 
    YOUR\_SHOPPING\_CART\_DIRECTORY/images/
@@ -923,8 +924,8 @@ If you have found this useful and would like to reward the maintainer you can ma
          the Browse button to load RemoveAll.sql into zen
          cart.
       5. Press send button to execute script
-6. Copy the files from BigRoyalMail\_V3.9.0/includes/\- and
-   BigRoyalMail\_V3.9.0/images/\- onto your server into:
+6. Copy the files from BigRoyalMail\_V3.9.1/includes/\- and
+   BigRoyalMail\_V3.9.1/images/\- onto your server into:
    YOUR\_SHOPPING\_CART\_DIRECTORY/includes/
 
    YOUR\_SHOPPING\_CART\_DIRECTORY/images/
@@ -1106,8 +1107,8 @@ If you have found this useful and would like to reward the maintainer you can ma
          the Browse button to load RemoveAll.sql into zen
          cart.
       5. Press send button to execute script
-6. Copy the files from BigRoyalMail\_V3.9.0/includes/\- and
-   BigRoyalMail\_V3.9.0/images/\- onto your server into:
+6. Copy the files from BigRoyalMail\_V3.9.1/includes/\- and
+   BigRoyalMail\_V3.9.1/images/\- onto your server into:
    YOUR\_SHOPPING\_CART\_DIRECTORY/includes/
 
    YOUR\_SHOPPING\_CART\_DIRECTORY/images/
@@ -1150,4 +1151,3 @@ If you have found this useful and would like to reward the maintainer you can ma
    multiline SQL statements are being incorrectly flagged as
    errors.
    This has been fixed in 1.5.7a and above.**
-
