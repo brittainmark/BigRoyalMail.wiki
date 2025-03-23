@@ -6,8 +6,15 @@ If you have found this useful and would like to reward the maintainer you can ma
 
 The support thread is at [http://www.zen-cart.com/showthread.PHP?198005-Big-Royal-Mail-3-0](http://www.zen-cart.com/showthread.PHP?198005-Big-Royal-Mail-3-0).
 
-### BigRoyalMail version 3.9.0 Updated by Mark Brittain
+### BigRoyalMail version 3.9.1 Updated by Mark Brittain
 Released under GPL. Please send donations via PayPal to messages@inner-light.co.uk, or click [to Donate](https://www.innerlightworkers.co.uk/donate.htm). Thanks.
+
+#### Version 3.9.1
+- Update to rates.php and rVersion.php for April price rise
+- corrected attribute pricing for Royal Mail Tracked 24 and 48.
+- PrintedPapers.sql updated for April 2025 prices rise
+- apr2024Update.sql created for April 2025 prices rise
+- created wiki for documentation
 
 #### Version 3.9.0
 - Update to rates.php and rVersion.php for April price rise
