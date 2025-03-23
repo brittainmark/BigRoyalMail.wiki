@@ -248,7 +248,7 @@ If you have found this useful and would like to reward the maintainer you can ma
 3. If you have modified and of the files language files and saved
    them to your template these will need changing to 'lang.' files
    and modifying to the zen cart 1.5.8 standard See
-   [Zen Cart documentation](https://tutorials.zen-cart.com/dev/code/158_language_files/)
+   [Zen Cart documentation](https://tutorials.zen-cart.com/dev/languages/158_language_files/)
 4. Remove EU modules.
    1. Delete the following files
       - rmamteuletter.php
