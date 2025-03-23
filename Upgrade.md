@@ -149,7 +149,7 @@ If you have found this useful and would like to reward the maintainer you can ma
 3. If you have modified and of the files language files and saved
    them to your template these will need changing to 'lang.' files
    and modifying to the zen cart 1.5.8 standard See
-   [Zen Cart documentation](https://tutorials.zen-cart.com/user/localization/basic_158_language_customizations/)
+   [Zen Cart documentation](https://docs.zen-cart.com/user/languages/basic_158_language_customizations/)
 4. Copy the files from BigRoyalMail\_V3.9.1/includes/\- and
    BigRoyalMail\_V3.9.1/images/\- onto your server into:
    YOUR\_SHOPPING\_CART\_DIRECTORY/includes/
@@ -248,7 +248,7 @@ If you have found this useful and would like to reward the maintainer you can ma
 3. If you have modified and of the files language files and saved
    them to your template these will need changing to 'lang.' files
    and modifying to the zen cart 1.5.8 standard See
-   [Zen Cart documentation](https://tutorials.zen-cart.com/dev/languages/158_language_files/)
+   [Zen Cart documentation](hhttps://docs.zen-cart.com/user/languages/basic_158_language_customizations/)
 4. Remove EU modules.
    1. Delete the following files
       - rmamteuletter.php
@@ -382,7 +382,7 @@ If you have found this useful and would like to reward the maintainer you can ma
 3. If you have modified and of the files language files and saved
    them to your template these will need changing to 'lang.' files
    and modifying to the zen cart 1.5.8 standard See
-   [Zen Cart documentation](https://tutorials.zen-cart.com/dev/code/158_language_files/)
+   [Zen Cart documentation](https://docs.zen-cart.com/user/languages/basic_158_language_customizations/)
 4. Remove the following files
    1. YOUR\_SHOPPING\_CART\_DIRECTORY/includes/languages/english/modules/shipping/rmsmparcelsf.php
    2. YOUR\_SHOPPING\_CART\_DIRECTORY/includes/modules/shipping/rmsmparcelsf.php
@@ -511,7 +511,7 @@ If you have found this useful and would like to reward the maintainer you can ma
 3. If you have modified and of the files language files and saved
    them to your template these will need changing to 'lang.' files
    and modifying to the zen cart 1.5.8 standard See
-   [Zen Cart documentation](https://tutorials.zen-cart.com/dev/code/158_language_files/)
+   [Zen Cart documentation](https://docs.zen-cart.com/user/languages/basic_158_language_customizations/)
 4. Remove the following files
    1. YOUR\_SHOPPING\_CART\_DIRECTORY/includes/languages/english/modules/shipping/rmamassmallpacket.php
    2. YOUR\_SHOPPING\_CART\_DIRECTORY/includes/languages/english/modules/shipping/rmamassmallpacket500.php
@@ -662,7 +662,7 @@ If you have found this useful and would like to reward the maintainer you can ma
 3. If you have modified and of the files language files and saved
    them to your template these will need changing to 'lang.' files
    and modifying to the zen cart 1.5.8 standard See
-   [Zen Cart documentation](https://tutorials.zen-cart.com/dev/code/158_language_files/)
+   [Zen Cart documentation](https://docs.zen-cart.com/user/languages/basic_158_language_customizations/)
 4. Remove the following files
    1. YOUR\_SHOPPING\_CART\_DIRECTORY/includes/languages/english/modules/shipping/rm1stpacket.php
    2. YOUR\_SHOPPING\_CART\_DIRECTORY/includes/languages/english/modules/shipping/rm1stpacketsf.php
@@ -838,7 +838,7 @@ If you have found this useful and would like to reward the maintainer you can ma
 3. If you have modified and of the files language files and saved
    them to your template these will need changing to 'lang.' files
    and modifying to the zen cart 1.5.8 standard See
-   [Zen Cart documentation](https://tutorials.zen-cart.com/dev/code/158_language_files/)
+   [Zen Cart documentation](https://docs.zen-cart.com/user/languages/basic_158_language_customizations/)
 4. Remove the following files after you are ready to use the
    new rates. 2nd April 2013 is when the new rates go live
    1. YOUR\_SHOPPING\_CART\_DIRECTORY/includes/languages/english/modules/shipping/rm1stpacket.php
@@ -1019,7 +1019,7 @@ If you have found this useful and would like to reward the maintainer you can ma
 3. If you have modified and of the files language files and saved
    them to your template these will need changing to 'lang.' files
    and modifying to the zen cart 1.5.8 standard See
-   [Zen Cart documentation](https://tutorials.zen-cart.com/dev/code/158_language_files/)
+   [Zen Cart documentation](https://docs.zen-cart.com/user/languages/basic_158_language_customizations/)
 4. Remove the following files
    1. YOUR\_SHOPPING\_CART\_DIRECTORY/includes/languages/english/modules/shipping/rmamassmallpacket.php
    2. YOUR\_SHOPPING\_CART\_DIRECTORY/includes/languages/english/modules/shipping/rmamassmallpacket500.php
