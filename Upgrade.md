@@ -11,7 +11,7 @@ If you have found this useful and would like to reward the maintainer you can ma
 - [3.9.1](#from-version-37-to-390)
 - [3.8 any](#from-version-37-to-390)
 - [3.7 any](#from-version-37-to-390)
-- [3.6 any](#from-version-350-to-3-any)
+- [3.6 any](#from-version-350-to-36-any)
 - [3.5 any](#from-version-350-to-36-any)
 - [3.4.1](#from-version-321-to-34-any)
 - [3.4.0](#from-version-321-to-34-any)
