@@ -11,10 +11,12 @@ Released under GPL. Please send donations via PayPal to messages@inner-light.co.
 
 #### Version 3.9.1
 - Update to rates.php and rVersion.php for April price rise
-- corrected attribute pricing for Royal Mail Tracked 24 and 48.
+- Update insuramce rates
+- Change max values to match net insurance max values
+- Corrected attribute pricing for Royal Mail Tracked 24 and 48.
 - PrintedPapers.sql updated for April 2025 prices rise
 - apr2024Update.sql created for April 2025 prices rise
-- created wiki for documentation
+- Created wiki for documentation
 
 #### Version 3.9.0
 - Update to rates.php and rVersion.php for April price rise
