@@ -7,7 +7,7 @@ Welcome to the Big Royal Mail Wiki! This project provides comprehensive shipping
 - [How to Install Big Royal Mail] (Installation)
 - [How to Upgrade](#Upgrade)
 - [How to Use Attribute Pricing](AttributePricing)
-- [Credits](Credits)
+- [Version History](VersionHistory)
 
 
 This module comprises separate shipping modules and tariffs for the shipping methods available from the post office:
