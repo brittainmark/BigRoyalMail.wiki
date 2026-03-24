@@ -29,7 +29,7 @@ Thanks to Hairydog for the text above, hope you find it useful.
 
 ## How to Install Big Royal Mail
 
-See [CREDITS](Version-History) for licence and contributors.
+See [Version History](Version-History) for licence and contributors.
 
 ### INSTALLATION
 
