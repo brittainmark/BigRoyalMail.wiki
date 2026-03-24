@@ -73,6 +73,7 @@ See [CREDITS](Credits) for licence and contributors.
       iii. Medium Parcel  
       iv. Special Delivery or Parcel Force  
       v. Do Not Use Any Big Royal Mail Modules
+
       Therefore, if you select Large letter, only standard letter will be excluded.  
       If you select Medium Parcel then standard letter, Large Letter and Small Parcel will be excluded. For more information, see [HowToUseAttributePricing](AttributePricing)
 
