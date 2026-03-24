@@ -40,17 +40,17 @@ See [CREDITS](Version-History) for licence and contributors.
 2. Install the plugin
 
    1. Login to your admin.
-   2. Navigate to Modules::Plugin Manager
+   2. Navigate to Modules > Plugin Manager
    3. Find BigRoyal Mail in the list of plugins
    4. If a presented with multiple versions select the version you want to install/update to.
    5. Click Update or Install (which ever option is presented)
-   6. Confirm you want to procedd by clicking Update of install on the new screen 
+   6. Confirm you want to proceed by clicking Update of install on the new screen 
 
 2. Set up the modules you want
    - **Note:** If you intend to use the UK tracked 24 or 48 modules, please check that your post office is accepting these.
 
    1. Login to your Zen Cart admin.
-   2. Go to Admin > Modules > Shipping
+   2. Navigate to Admin > Modules > Shipping
    3. Select the modules you want to install by clicking on it then clicking install.
    4. Modify any of the settings, then click Update.
    5. Repeat steps 3) and 4) for all the modules you wish to install.
@@ -58,7 +58,7 @@ See [CREDITS](Version-History) for licence and contributors.
       **NB. Version 4.0.0 is an encapsulated plugin and requires Zen Cart 2.1.0 upwards. Use version 3.9.2 for any lower versions of Zen Cart. You will have to manually update the rates which you can find in the ([rates file](https://github.com/brittainmark/BigRoyalMail/blob/main/includes/modules/shipping/BigRoyalMail/rates.php). You will also need to turn off the following methods ( rmamlargelettersf, rmamlettersf, rmamparcel, rmamparcelsf, rmamtletter, rmamtparcel, rmamtsparcel, rmpfgeconomy, rmpfgvalue) as they are no longer available**
   
       **NB. Version 3.7.0 - 3.9.2 is designed to work with Zen Cart 1.5.8 upwards. Use version 3.6.0 for any lower versions of Zen Cart. You will have to manually update the rates which you can find in the ([rates file](https://github.com/brittainmark/BigRoyalMail/blob/main/includes/modules/shipping/BigRoyalMail/rates.php). You will also need to turn off the following methods ( rmamlargelettersf, rmamlettersf, rmamparcel, rmamparcelsf, rmamtletter, rmamtparcel, rmamtsparcel, rmpfgeconomy, rmpfgvalue) as they are no longer available
-   UK tracked 24 and 48 are not available in that release.**
+   UK Tracked 24 and 48 are not available in that release.**
 
 4. If you want to force a minimum delivery method, then set the appropriate attributes for each product. This can be done by visiting the product
 
