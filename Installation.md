@@ -20,7 +20,7 @@ Some items are too big for certain postage methods. If you want to restrict the 
 
 Then it is easy to use the Attribute Controller to assign the relevant postage methods to an item.
 
-If you read [HowToUseAttributePricing](AttributePricing) it lists how it works.  
+If you read [HowToUseAttributePricing](Attribute-Pricing) it lists how it works.  
 In the first table on that page, across the top, there are the different attribute values you might have assigned to the item. Down the side are listed the modules that can be offered if that attribute is set.  
 To read the table, look down the column under the attribute you have set for an item, and the rows marked with Y show the delivery modules available for that product.  
 As you can see, if no attribute is set, all options are shown to the customer. If you set an option, that and any "larger" options are shown. Further down the page there is another table. This is for when you have enabled "Attribute match" to "true" for specific delivery options. Only exact matches will be available, not giving the customer the option of a "bigger" alternative. For example, with "Attribute match" off, an item set to "large letter" would also show the option of "small parcel" and "medium parcel". With "attribute match" on, only "large letter" would be offered. Where items in the basket have different options, only the biggest one will be offered. Once you have assigned the relevant attribute value to an item, Zen Cart has a feature to copy that item's attributes to other items or to all items in specified categories. So if you start with an item with no other attributes, you can easily copy it around your store.
