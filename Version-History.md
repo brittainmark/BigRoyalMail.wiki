@@ -6,12 +6,26 @@ If you have found this useful and would like to reward the maintainer you can ma
 
 The support thread is at [http://www.zen-cart.com/showthread.PHP?198005-Big-Royal-Mail-3-0](http://www.zen-cart.com/showthread.PHP?198005-Big-Royal-Mail-3-0).
 
-### BigRoyalMail version 3.9.1 Updated by Mark Brittain
-Released under GPL. Please send donations via PayPal to messages@inner-light.co.uk, or click [to Donate](https://www.innerlightworkers.co.uk/donate.htm). Thanks.
+### BigRoyalMail version 4.0.0 Updated by Mark Brittain
+Released under GPL. Please send donations via PayPal to messages@inner-light.co.uk, or click [to donate](https://www.innerlightworkers.co.uk/donate.htm). Thanks.
 
+#### Version 4.0.0
+- Convert to encapsulated plugin
+- Update rates.php for April 2026 price rise
+- Remove discontinued methods rmamlargelettersf, rmamlettersf, rmamparcel, rmamparcelsf, rmamtletter, rmamtparcel, rmamtsparcel, rmpfgeconomy, rmpfgvalue
+- Add small and medium parcel for overseas postage
+- Adjust compensation on Special deliver, International Tracked and Parcel Force methods
+- Create Wiki pages in GitHub for documentation.
+- Remove Version display from Admin Shipping Module screen.
+#### Version 3.9.2
+- Update to rates.php and rVersion.php for October 2025 price rise
+- Remove Parcelforce 9am 
+- Reduce max amount to £75 on UK tracked 24/48 in line with reduced compensation.
+- PrintedPapers.sql updated for October 2025 prices rise
+- apr2025Update.sql created for October 2025 prices rise
 #### Version 3.9.1
 - Update to rates.php and rVersion.php for April price rise
-- Update insuramce rates
+- Update insurance rates
 - Change max values to match net insurance max values
 - Corrected attribute pricing for Royal Mail Tracked 24 and 48.
 - PrintedPapers.sql updated for April 2025 prices rise
@@ -28,7 +42,7 @@ Released under GPL. Please send donations via PayPal to messages@inner-light.co.
 #### Version 3.8.0
 - Update to make future updates easier. Added rates.php and rVersion.php
 - Moved global statements to includes where they are used.
-- Changed version to display the rates version as well as the code version so future rate changes will not require changes to all files.
+- Changed version to display the rates version as well as the code version, so future rate changes will not require changes to all files.
 - Updated Royal Mail rates for October 2023 price rise
 - PrintedPapers.sql updated for October 2023 prices rise
 - 2023OctUpdate.sql created for October 2023 prices rise
