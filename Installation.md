@@ -4,8 +4,8 @@ If you have found this useful and would like to reward the maintainer you can ma
 
 ## Installation overview
 
-This module installs in much the same way as other modules. Simply copy the "includes" and "image" folders to your online store directory.  
-Then go to modules > shipping in the store admin.  
+This module is an encapsulated plugin. It installs like other encapsulated plugins. First copy the contents of zc_plugins to your site zc_plugins folder. Then log in to your admin and navigate to Modules::Plugin Manager find Big Royal Mail in the list of plugins and install.
+Then go to Modules::shipping to enable the shipping methods you want to use.  
 For each of the methods you want to install, select that line and click [Install].  
 Next, click [Edit] and switch it on (enable this shipping option "true").
 
@@ -16,7 +16,8 @@ If you want to add an amount for packaging cost, put that into the "Handling Fee
 
 If the order total is more than a set amount, this shipping method won't be offered. To change this limit, alter the amount in the "Maximum order value" box. To disable the limit, enter -1 in the box.
 
-Some items are too big for certain postage methods. If you want to restrict the shipping options for a product, you assign a read-only attribute to the item, which sets the "minimum" delivery method. Run the SQL file "install3.2.sql" which will set up the attribute values.  
+Some items are too big for certain postage methods. If you want to restrict the shipping options for a product, you assign a read-only attribute to the item, which sets the "minimum" delivery method. 
+
 Then it is easy to use the Attribute Controller to assign the relevant postage methods to an item.
 
 If you read [HowToUseAttributePricing](AttributePricing) it lists how it works.  
@@ -32,10 +33,18 @@ See [CREDITS](Credits) for licence and contributors.
 
 ### INSTALLATION
 
-1. Copy the files from BigRoyalMail_V3.9.0/includes/* and BigRoyalMail_V3.9.0/images/* onto your server into:
+1. Copy the files from BigRoyalMail_V4.0.0/zc_plugins/* onto your server into:
 
-   - YOUR_SHOPPING_CART_DIRECTORY/includes/
-   - YOUR_SHOPPING_CART_DIRECTORY/images/
+   - YOUR_SHOPPING_CART_DIRECTORY/zc_plugins
+
+2. Install the plugin
+
+   1. Login to your admin.
+   2. navigate to Modules::Plugin Manager
+   3. Find BigRoyal Mail in the list of plugins
+   4. If a presented with multiple versions select the version you want to install/update to.
+   5. Click Update or Install (which ever option is presented)
+   6. Confirm you want to procedd by clicking Update of install on the new screen 
 
 2. Set up the modules you want
    - **Note:** If you intend to use the UK tracked 24 or 48 modules, please check that your post office is accepting these.
@@ -46,16 +55,9 @@ See [CREDITS](Credits) for licence and contributors.
    4. Modify any of the settings, then click Update.
    5. Repeat steps 3) and 4) for all the modules you wish to install.
 
-3. Run Install3.2.sql to add the entries to the configuration file.
-
-   1. Login to your Zen Cart admin
-   2. Use Tools > Install SQL Patches
-   3. Copy the contents of Install3.2.sql and paste into the text window  
-      or  
-      Use the Browse button to load Install3.2.sql into Zen Cart.
-   4. Press send button to execute script
-
-   **NB. Version 3.7.0 onwards is designed to work with Zen Cart 1.5.8 upwards. Use version 3.6.0 for any lower versions of Zen Cart. You can still use the yyyyUpdate.sql file from this release for the latest rates.  
+      **NB. Version 4.0.0 is an encapsulated plugin and requires Zen Cart 2.1.0 upwards. Use version 3.9.2 for any lower versions of Zen Cart. You will have to manually update the rates which you can find in the ([rates file](https://github.com/brittainmark/BigRoyalMail/blob/main/includes/modules/shipping/BigRoyalMail/rates.php). You will also need to turn off the following methods ( rmamlargelettersf, rmamlettersf, rmamparcel, rmamparcelsf, rmamtletter, rmamtparcel, rmamtsparcel, rmpfgeconomy, rmpfgvalue) as they are no longer available**
+  
+    **NB. Version 3.7.0 - 3.9.2 is designed to work with Zen Cart 1.5.8 upwards. Use version 3.6.0 for any lower versions of Zen Cart. You will have to manually update the rates which you can find in the ([rates file](https://github.com/brittainmark/BigRoyalMail/blob/main/includes/modules/shipping/BigRoyalMail/rates.php). You will also need to turn off the following methods ( rmamlargelettersf, rmamlettersf, rmamparcel, rmamparcelsf, rmamtletter, rmamtparcel, rmamtsparcel, rmpfgeconomy, rmpfgvalue) as they are no longer available
    UK tracked 24 and 48 are not available in that release.**
 
 4. If you want to force a minimum delivery method, then set the appropriate attributes for each product. This can be done by visiting the product
@@ -70,6 +72,7 @@ See [CREDITS](Credits) for licence and contributors.
       ii. Small Parcel  
       iii. Medium Parcel  
       iv. Special Delivery or Parcel Force  
+      v. Do Not Use Any Big Royal Mail Modules
       Therefore, if you select Large letter, only standard letter will be excluded.  
       If you select Medium Parcel then standard letter, Large Letter and Small Parcel will be excluded. For more information, see [HowToUseAttributePricing](AttributePricing)
 
