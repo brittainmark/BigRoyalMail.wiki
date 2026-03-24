@@ -17,5 +17,6 @@ If you have found this useful and would like to reward the maintainer you can ma
    3. Find Big Royal Mail in the list of plugins and click on it
    5. Click Install
    6. Confirm you want to proceed by clicking install on the new screen.
-If the install will attempt to delete all the old files from the non-encapsulated version. If it does not have permissions or is unable to delete a file or remove a directory an error message will be displayed with a list of the files/directories  that need to be deleted. Please delete the files/directories listed then retry the install.
+
+   If the install will attempt to delete all the old files from the non-encapsulated version. If it does not have permissions or is unable to delete a file or remove a directory an error message will be displayed with a list of the files/directories  that need to be deleted. Please delete the files/directories listed then retry the install.
 
