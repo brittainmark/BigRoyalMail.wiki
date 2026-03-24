@@ -4,7 +4,7 @@ If you have found this useful and would like to reward the maintainer you can ma
 
 ## Version History and Credits
 
-The support thread is at [http://www.zen-cart.com/showthread.PHP?198005-Big-Royal-Mail-3-0](https://www.zen-cart.com/showthread.php/198005-Big-Royal-Mail-3-0).
+The support thread is at [https://www.zen-cart.com/showthread.php?198005-Big-Royal-Mail-3-0](https://www.zen-cart.com/showthread.php?198005-Big-Royal-Mail-3-0).
 
 ### BigRoyalMail version 4.0.0 Updated by Mark Brittain
 Released under GPL. Please send donations via PayPal to messages@inner-light.co.uk, or click [to donate](https://www.innerlightworkers.co.uk/donate.htm). Thanks.
