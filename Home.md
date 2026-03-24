@@ -2,6 +2,7 @@
 
 ### Introduction
 Welcome to the Big Royal Mail Wiki! This project provides comprehensive shipping options for Zen Cart using the Royal Mail service.
+As of version 4.0.0 this plugin is now an encapsulated plugin.
 
 ### Table of Contents
 - [How to Install Big Royal Mail] (Installation)
@@ -23,10 +24,8 @@ This module comprises separate shipping modules and tariffs for the shipping met
 - Royal Mail International Tracked & Signed
 - Royal Mail International Standard
 - Parcel Force Worldwide UK delivery: 48hr, 24hr, AM, by 10am, by 9am
-- Parcel Force Worldwide International delivery: Express, Value, Priority, Economy, Ireland Express.
+- Parcel Force Worldwide International delivery: Express, Priority, Ireland Express.
 
-All the rates set in these modules are the rates you pay at the Post Office counter as of 7 April 2025. 
+All the rates set in these modules are the rates you pay at the Post Office counter as of 6 April 2026. 
 
 You can also use attributes to exclude certain postage methods for a product with [attribute pricing](AttributePricing).
-
-There is a SQL update file available if you are shipping printed paper. Note that the modules do not differentiate between printed papers and normal products. Therefore, it assumes all printed papers if you apply the SQL file.
