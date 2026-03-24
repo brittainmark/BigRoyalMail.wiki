@@ -28,4 +28,4 @@ This module comprises separate shipping modules and tariffs for the shipping met
 
 All the rates set in these modules are the rates you pay at the Post Office counter as of 6 April 2026. 
 
-You can also use attributes to exclude certain postage methods for a product with [attribute pricing](AttributePricing).
+You can also use attributes to exclude certain postage methods for a product with [attribute pricing](Attribute-Pricing).
