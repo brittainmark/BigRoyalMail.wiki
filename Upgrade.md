@@ -24,6 +24,6 @@ If you have found this useful and would like to reward the maintainer you can ma
    2. Navigate to Admin > Modules > Shipping
    3. Select the modules you want to install by clicking on it then clicking install.
    4. Modify any of the settings, then click Update.
-   5. Repeat steps 3) and 4) for all the modules you wish to install.
+   5. Repeat steps iii) and iv) for all the modules you wish to install.
 
 
