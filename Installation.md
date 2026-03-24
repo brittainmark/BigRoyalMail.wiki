@@ -40,7 +40,7 @@ See [CREDITS](Credits) for licence and contributors.
 2. Install the plugin
 
    1. Login to your admin.
-   2. navigate to Modules::Plugin Manager
+   2. Navigate to Modules::Plugin Manager
    3. Find BigRoyal Mail in the list of plugins
    4. If a presented with multiple versions select the version you want to install/update to.
    5. Click Update or Install (which ever option is presented)
@@ -57,7 +57,7 @@ See [CREDITS](Credits) for licence and contributors.
 
       **NB. Version 4.0.0 is an encapsulated plugin and requires Zen Cart 2.1.0 upwards. Use version 3.9.2 for any lower versions of Zen Cart. You will have to manually update the rates which you can find in the ([rates file](https://github.com/brittainmark/BigRoyalMail/blob/main/includes/modules/shipping/BigRoyalMail/rates.php). You will also need to turn off the following methods ( rmamlargelettersf, rmamlettersf, rmamparcel, rmamparcelsf, rmamtletter, rmamtparcel, rmamtsparcel, rmpfgeconomy, rmpfgvalue) as they are no longer available**
   
-    **NB. Version 3.7.0 - 3.9.2 is designed to work with Zen Cart 1.5.8 upwards. Use version 3.6.0 for any lower versions of Zen Cart. You will have to manually update the rates which you can find in the ([rates file](https://github.com/brittainmark/BigRoyalMail/blob/main/includes/modules/shipping/BigRoyalMail/rates.php). You will also need to turn off the following methods ( rmamlargelettersf, rmamlettersf, rmamparcel, rmamparcelsf, rmamtletter, rmamtparcel, rmamtsparcel, rmpfgeconomy, rmpfgvalue) as they are no longer available
+      **NB. Version 3.7.0 - 3.9.2 is designed to work with Zen Cart 1.5.8 upwards. Use version 3.6.0 for any lower versions of Zen Cart. You will have to manually update the rates which you can find in the ([rates file](https://github.com/brittainmark/BigRoyalMail/blob/main/includes/modules/shipping/BigRoyalMail/rates.php). You will also need to turn off the following methods ( rmamlargelettersf, rmamlettersf, rmamparcel, rmamparcelsf, rmamtletter, rmamtparcel, rmamtsparcel, rmpfgeconomy, rmpfgvalue) as they are no longer available
    UK tracked 24 and 48 are not available in that release.**
 
 4. If you want to force a minimum delivery method, then set the appropriate attributes for each product. This can be done by visiting the product
@@ -91,23 +91,18 @@ See [CREDITS](Credits) for licence and contributors.
 
 **NB.**
 
-1. I have now changed the modules to allow you to use attributes to determine the minimum delivery method for items (take some size into account). This does not take into account multiple items that when packed together would make the parcel larger than the size set. Therefore, you may still need to consider which modules you install.
+1. I have now changed the modules to allow you to use attributes to determine the minimum delivery method for items (take some size into account). This does not take into account multiple items that when packed together would make the parcel larger than the size set. Therefore, you may still need to consider which modules you install. Additionally, this does not take into account package dimensions introduced in version 2.0.0 of ZenCart
+
 2. All pricing information is based on Kg, not Lbs. If you are using Lbs as your weight measure, you will either have to adjust your product weights to Kg or recalculate the weights to Lbs.
 3. If you are using Kg and have not already done so, see ZenCart Docs [Product Weight - changing from pounds (lbs) to kg](https://docs.zen-cart.com/user/localization/changing_weight_to_kg/)
 
-If you wish to modify any of the text in the language files please use the template overrides system. Prior to Zen Cart V1.5.8 copy the file to your template folder in the **includes/language/english/modules/shipping/YOURTEMPLATE** this way you will not lose any changes if you install updates. As of Zen Cart 1.5.8 you only need to define the values you are changing. See [Zen Cart documentation](https://tutorials.zen-cart.com/dev/code/158_language_files/).
+4. If you wish to modify any of the text in the language files please use the template overrides system. Prior to Zen Cart V1.5.8 copy the file to your template folder in the **includes/language/english/modules/shipping/YOURTEMPLATE** this way you will not lose any changes if you install updates. As of Zen Cart 1.5.8 you only need to define the values you are changing. See [Zen Cart documentation](https://tutorials.zen-cart.com/dev/code/158_language_files/).
 
-Zen Cart 2.0 has a new method. See Zen Cart documentation [Storeowner Docs\Shipping\Shipping Dimensions](https://docs.zen-cart.com/user/shipping/shipping_dimensions/)
+5. Zen Cart 2.0 has a new method. See Zen Cart documentation [Storeowner Docs\Shipping\Shipping Dimensions](https://docs.zen-cart.com/user/shipping/shipping_dimensions/)
+
+6. Printed Paper rates are no longer provided as Royal Mail has unified them with normal parcel rates. 
 
 ---
 
 If you are upgrading, please read the file [UPGRADES](Upgrades).
 
----
-
-If you are using printer papers, you can ship up to 5kg overseas. The upgrade SQL PrintedPapers.sql will apply the rates.
-
-**NOTE:** It will not differentiate between printed papers and other types of post, so do not use this unless you know you are shipping printed papers.  
-Additionally, you must have installed the full package before applying this update, as it only changes the rates. See **PrintedPapers.sql** for how to apply.
-
-**NOTE 2:** Canada and Cambodia have a max weight limit of 2Kg regardless.
