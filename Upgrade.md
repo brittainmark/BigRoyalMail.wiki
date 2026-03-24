@@ -18,3 +18,12 @@ If you have found this useful and would like to reward the maintainer you can ma
    5. Click Install
    6. Confirm you want to proceed by clicking install on the new screen.<br>(If the install will attempt to delete all the old files from the non-encapsulated version. If it does not have permissions or is unable to delete a file or remove a directory an error message will be displayed with a list of the files/directories  that need to be deleted. Please delete the files/directories listed then retry the install.)
 
+1. Set up the modules you want
+
+   1. Login to your Zen Cart admin.
+   2. Go to Admin > Modules > Shipping
+   3. Select the modules you want to install by clicking on it then clicking install.
+   4. Modify any of the settings, then click Update.
+   5. Repeat steps 3) and 4) for all the modules you wish to install.
+
+
