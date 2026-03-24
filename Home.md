@@ -6,7 +6,7 @@ As of version 4.0.0 this plugin is now an encapsulated plugin.
 
 ### Table of Contents
 - [How to Install Big Royal Mail] (Installation)
-- [How to Upgrade](#Upgrade)
+- [How to Upgrade](Upgrade)
 - [How to Use Attribute Pricing](Attribute-Pricing)
 - [Version History](Version-History)
 
