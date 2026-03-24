@@ -75,7 +75,7 @@ See [Version History](Version-History) for licence and contributors.
       v. Do Not Use Any Big Royal Mail Modules
 
       Therefore, if you select Large letter, only standard letter will be excluded.  
-      If you select Medium Parcel then standard letter, Large Letter and Small Parcel will be excluded. For more information, see [HowToUseAttributePricing](AttributePricing)
+      If you select Medium Parcel then standard letter, Large Letter and Small Parcel will be excluded. For more information, see [HowToUseAttributePricing](Attribute-Pricing)
 
 5. Check the default shipping and packing configuration.
 
@@ -104,5 +104,5 @@ See [Version History](Version-History) for licence and contributors.
 
 ---
 
-If you are upgrading, please read the file [UPGRADES](Upgrades).
+If you are upgrading, please read the file [Upgrade](Upgrade).
 
